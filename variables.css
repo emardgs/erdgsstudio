@@ -1,0 +1,25 @@
+/* Variables globales du site à modifier pour changer l'identité visuelle */
+:root {
+  /* Couleurs */
+  --color-primary: #1A1A1A;
+  --color-accent: #FECB3E;
+  --bg-page: #FFFDF7;
+  --bg-card: #F0EDE3;
+  --text-primary: #1A1A1A;
+  --text-secondary: #999999;
+
+  /* Typographie */
+  --font-heading: 'Gotham', serif;
+  --font-body: 'Gotham', sans-serif;
+  --font-size-base: 16px;
+
+  /* Espacements */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+  --spacing-xl: 64px;
+
+  /* Divers */
+  --radius-card: 8px;
+  --transition-base: 0.2s ease;
+}

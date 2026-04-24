@@ -1,0 +1,59 @@
+/* Section de contact présentée comme un bloc calme et lisible */
+.contact-section {
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-xl);
+  padding-left: var(--spacing-lg);
+}
+
+/* Carte de contact qui rassemble le texte et les liens utiles */
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  background-color: var(--bg-card);
+  border-radius: var(--radius-card);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+}
+
+/* Titre de la section contact */
+.contact-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 400;
+}
+
+/* Texte d'introduction pour inviter à écrire au studio */
+.contact-text {
+  margin: 0;
+  max-width: 640px;
+}
+
+/* Groupe de liens de contact et de réseaux */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+/* Lien individuel dans la zone de contact */
+.contact-link {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Réduction des marges horizontales sur mobile */
+@media (max-width: 768px) {
+  .contact-section {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .contact-card {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+}

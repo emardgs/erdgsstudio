@@ -1,0 +1,97 @@
+/* Mise en page générale des pages de détail de projet */
+.project-page {
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-xl);
+  padding-left: var(--spacing-lg);
+}
+
+/* Conteneur vertical qui suit le gabarit commun à tous les projets */
+.project-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+/* Grande image d'ouverture affichée en tête de page */
+.project-hero-media {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin: 0;
+}
+
+/* Image principale du projet affichée en pleine largeur */
+.project-hero-image {
+  width: 100%;
+  border-radius: var(--radius-card);
+}
+
+/* Légende de l'image principale */
+.project-caption {
+  color: var(--text-secondary);
+}
+
+/* Galerie de quatre images placées après l'image d'ouverture */
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Figure individuelle dans la galerie secondaire */
+.project-gallery-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin: 0;
+}
+
+/* Image secondaire affichée dans la galerie */
+.project-gallery-image {
+  width: 100%;
+  border-radius: var(--radius-card);
+}
+
+/* Bloc de texte placé sous les images du projet */
+.project-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-width: 760px;
+}
+
+/* Titre principal de la page projet */
+.project-page-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/* Ligne d'information courte sur la discipline et l'année */
+.project-page-meta {
+  color: var(--text-secondary);
+}
+
+/* Description développée du projet */
+.project-page-description {
+  margin: 0;
+}
+
+/* Adaptation du gabarit projet pour les petits écrans */
+@media (max-width: 768px) {
+  .project-page {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .project-page-title {
+    font-size: 2rem;
+  }
+}

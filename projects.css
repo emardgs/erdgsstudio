@@ -1,0 +1,96 @@
+/* Section qui regroupe les projets ou les cartes de contenu */
+.projects-section {
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-xl);
+  padding-left: var(--spacing-lg);
+}
+
+/* Titre de section utilisé avant la grille de projets */
+.section-title {
+  margin-top: 0;
+  margin-bottom: var(--spacing-lg);
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #FECB3E;;
+}
+
+/* Grille principale en trois colonnes pour les cartes */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Carte individuelle d'un projet */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--text-primary);
+  border-radius: var(--radius-card);
+}
+
+/* Zone d'image à l'intérieur d'une carte de projet */
+.project-image {
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-top-left-radius: var(--radius-card);
+  border-top-right-radius: var(--radius-card);
+}
+
+/* Contenu textuel d'une carte projet */
+.project-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  color: white;
+}
+
+/* Métadonnées courtes comme la discipline ou l'année */
+.project-meta {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* Titre du projet dans une carte */
+.project-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #FECB3E;
+}
+
+/* Description du projet dans la carte */
+.project-description {
+  margin: 0;
+}
+
+/* Lien placé en bas d'une carte pour accéder au détail */
+.project-link {
+  margin-top: auto;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Variante de lien simple utilisée dans certains textes */
+.project-link-inline {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Passage en colonne unique sur les petits écrans */
+@media (max-width: 768px) {
+  .projects-section {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,56 @@
+/* Pied de page qui clôt chaque page avec les informations essentielles */
+.site-footer {
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: var(--bg-card);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+}
+
+/* Conteneur souple du contenu du footer */
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+/* Marque affichée dans le footer */
+.footer-brand {
+  font-family: var(--font-heading);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Ensemble des liens sociaux dans le footer */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+/* Lien individuel du footer */
+.footer-link {
+  color: var(--text-secondary);
+}
+
+/* Mention de copyright de fin de page */
+.footer-copy {
+  color: var(--text-secondary);
+}
+
+/* Réorganisation du footer pour les petits écrans */
+@media (max-width: 768px) {
+  .site-footer {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,53 @@
+/* Grande introduction des pages principales */
+.hero {
+  padding-top: 150px;
+  padding-right: var(--spacing-lg);
+  padding-bottom: 150px;
+  padding-left: var(--spacing-lg);
+  background-image: url("./15bd5e486b8711c761ed385eafa4948c.jpg");
+  background-size: cover;
+}
+
+/* Colonne de texte de l'introduction */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-width: 720px;
+}
+
+/* Petit texte d'ouverture placé avant le titre */
+.hero-kicker {
+  color: white;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Titre principal unique de chaque page */
+.hero-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--color-accent);;
+}
+
+/* Texte d'accroche sous le titre */
+.hero-text {
+  margin: 0;
+  max-width: 620px;
+  color: white;
+}
+
+/* Ajustement des marges sur mobile pour garder de l'air */
+@media (max-width: 768px) {
+  .hero {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+}
